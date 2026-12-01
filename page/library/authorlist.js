@@ -403,7 +403,8 @@ const authorsData = {
     zakharov: {
         name: "@Матвей Захаров",
         link: "https://discord.com/users/1222612224632160470",
-        color: "#3B83BD"
+        color: "#3B83BD",
+        rights: true
     },
     deleted: {
         name: "undefined",
